@@ -2,6 +2,9 @@ Revision history for Lufi
 
 0.08.0 ????-??-??
 
+0.07.5 2026-11-29
+	- 🔒️ — Fix dependency security issue UPDATE ASAP!
+
 0.07.4 2026-09-14
 	- 🔒️ — Fix security issue (#329) UPDATE ASAP!
 
