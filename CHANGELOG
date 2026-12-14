@@ -2,8 +2,11 @@ Revision history for Lufi
 
 0.08.0 ????-??-??
 
+0.07.6 ????-??-??
+	- 🔒️ — Fix cross-site scripting (#332)
+
 0.07.5 2026-11-29
-	- 🔒️ — Fix dependency security issue UPDATE ASAP!
+	- 🔒️ — Fix dependency security issue (#331) UPDATE ASAP!
 
 0.07.4 2026-09-14
 	- 🔒️ — Fix security issue (#329) UPDATE ASAP!

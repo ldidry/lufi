@@ -124,13 +124,13 @@ function spawnWebsocket(pa) {
                     var isZip = ($('#filesize').attr('data-zipped') === 'true');
                     if (data.type.match(/^image\//) !== null) {
                         innerHTML += `<img id="render-image" class="responsive-img" alt="${escapeHtml(data.name)}" src="${blobURL}">`;
-                    } else if (data.type.match(/^video\//) !== null) {
+                    } else if (data.type.match(/^video\/[a-zA-Z-+.]+$/) !== null) {
                         innerHTML += `<video class="responsive-video" controls>
-                                           <source src="${blobURL}" type="${data.type}">
+                                           <source src="${blobURL}" type="${escapeHtml(data.type)}">
                                       </video>`;
-                    } else if (data.type.match(/^audio\//) !== null) {
+                    } else if (data.type.match(/^audio\/[a-zA-Z-+.]+$/) !== null) {
                         innerHTML += `<audio class="responsive-video" controls>
-                                           <source src="${blobURL}" type="${data.type}">
+                                           <source src="${blobURL}" type="${escapeHtml(data.type)}">
                                       </audio>`;
                     } else if (isZip) {
                         innerHTML += `<p><a class="btn btn-primary" id="showZipContent">${i18n.showZipContent}</a></p>`;
